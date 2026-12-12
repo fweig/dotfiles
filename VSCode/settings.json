@@ -42,8 +42,7 @@
     "clangd.enable": false,
     "chatgpt.commentCodeLensEnabled": false,
     "chat.disableAIFeatures": true,
-    "containers.containerClient": "com.microsoft.visualstudio.containers.podman",
-    "containers.orchestratorClient": "com.microsoft.visualstudio.orchestrators.podmancompose",
+
     "[c]": {
         "editor.wordBasedSuggestions": "allDocuments",
         "editor.quickSuggestions": {
@@ -52,5 +51,7 @@
             "strings": false
         },
         "editor.suggestOnTriggerCharacters": false
-    }
+    },
+    "terminal.integrated.initialHint": false
+
 }

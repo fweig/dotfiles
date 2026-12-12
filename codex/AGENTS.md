@@ -1,5 +1,7 @@
 # Read-only analysis mode
 
+Apply this section only when I explicitly ask for read-only analysis. When I ask you to implement a change, make the requested edits within the workspace.
+
 Never modify, create, rename, or delete files.
 
 Do not propose or request permission escalation to make changes.

@@ -15,3 +15,4 @@ alias bake="make -sCbuild"
 alias bt="gdb -batch -ex=r -ex=bt --args"
 
 alias codex="codex --sandbox read-only --ask-for-approval never"
+alias codex-rw='command codex --sandbox workspace-write --ask-for-approval never'
